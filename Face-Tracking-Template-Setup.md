@@ -7,7 +7,7 @@ This setup will go over how to set up the face tracking template animations to d
 * Avatar with [SRanipal](https://docs.vrcft.io/docs/v4.0/category/intermediate), [ARkit](https://arkit-face-blendshapes.com/), and [UnifiedExpressions](https://docs.vrcft.io/docs/tutorial-avatars/tutorial-avatars-extras/unified-blendshapes) Blend Shapes - _Case Sensitive_ 
 Note what blendshapes are being used on the avatar. If you don’t know take look at this [Face Tracking Conversion](https://docs.google.com/spreadsheets/d/118jo960co3Mgw8eREFVBsaJ7z0GtKNr52IB4Bz99VTA/edit) for naming
 * Avoid unpacking FBX, make sure eye bones are assigned rig configuration before unpacking.
-* By default all animations are pointed to the Skinned Mesh Renderer named “Body” in the root of the avatar. Additional setup is require for meshes not named “Body” see “[Additional Setup - Non-Standard Mesh Names](https://docs.google.com/document/d/1ZiFPWTDbe4WZagNhMSk93E_AoZmecUte6RANbIso9Vo/edit#heading=h.li2uh5izo364)” section 
+* By default all animations are pointed to the Skinned Mesh Renderer named “Body” in the root of the avatar. Additional setup is require for meshes not named “Body” see Additional Setup - [Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names) section 
 
 ## Face Tracking Menu Controls
 Face tracking template has menu controls to allow toggling of the following:
