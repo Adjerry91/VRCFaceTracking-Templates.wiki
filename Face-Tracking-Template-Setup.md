@@ -21,7 +21,7 @@ _Tip - Recommend to leave VisemesEnable on with lip tracking as face tracking ha
 ## Prefab Setup
 1. Add/Import VCC listing https://adjerry91.github.io/VRCFaceTracking-Templates/
 2. Add/Import https://vrcfury.com/download
-3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the four different available blendshape VRCFury Face Tracking prefab templates.
+3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the four different available blendshape VRCFury Face Tracking prefab templates. \
 ![image15](https://github.com/user-attachments/assets/630201bb-6196-4a31-b12c-f0c321c677b1)\
 _Tip - you can change the view of the project window text on the bottom right slider_
 4. Drag the corresponding template prefab to the base of the avatar. \
