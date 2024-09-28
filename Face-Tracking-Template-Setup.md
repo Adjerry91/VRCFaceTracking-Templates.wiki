@@ -1,5 +1,5 @@
 ## Introduction
-This setup will go over how to set up the face tracking template animations to drive blendshapes and eye movements to Unity for VRChat.
+This setup will go over how to set up the face tracking template animations to drive blend shapes and eye movements to Unity for VRChat.
  
 ## Prerequisites
 * [VRCFaceTracking](https://docs.vrcft.io/docs/intro/getting-started) v5 setup and working. 
@@ -21,9 +21,10 @@ _Tip - Recommend to leave VisemesEnable on with lip tracking as face tracking ha
 ## Prefab Setup
 1. Add/Import VCC listing https://adjerry91.github.io/VRCFaceTracking-Templates/
 2. Add/Import https://vrcfury.com/download
-3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the four different available blendshape VRCFury Face Tracking prefab templates. \
+3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the four different available blend shape VRCFury Face Tracking prefab templates. \
 ![image15](https://github.com/user-attachments/assets/630201bb-6196-4a31-b12c-f0c321c677b1)\
-_Tip - you can change the view of the project window text on the bottom right slider_
+_Tip - you can change the view of the project window text on the bottom right slider_\
+_Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._
 4. Drag the corresponding template prefab to the base of the avatar. \
 ![image13](https://github.com/user-attachments/assets/87414d60-eb27-47ca-a477-bfec6cda9e90)
 
