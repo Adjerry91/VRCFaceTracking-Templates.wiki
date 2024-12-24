@@ -1,11 +1,38 @@
 # Intro
-Face tracking add-ons do not cover custom avatar setups. Usually you will need to transfer clothes, accessories, and materials to the face tracking model. This can be typically done easily with Pumpkin’s Avatar Tools. If the mesh FBX has been modified Pumpkin’s Avatar Tools method does not work.
+Face tracking add-ons do not cover custom avatar setups. Understanding how the face tracking templates work on models is required. See [template setup guide](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup).
 
-# Easiest Solution
-Keeping avatar modular is very strongly recommended. If the clothes and items to an avatar are just VRCFury prefabs just add them to the face tracking version. 
+### The Fundamentals of the template that need to be fulfilled
+1. Face tracking blend shapes are on the model mesh and named correctly
+2. Face tracking prefab (Face Tracking Animations)
+3. Modifications of the FX controller to block hand expressions and any auto blink logic
+
+### Methods of Avatar Setup
+1. Mesh Override
+2. Pumpkin Avatar Tools
+3. Mesh Data Transfer
+
+⚠️Before proceeding make sure you are a creating backup of your avatar⚠️
+
+# Mesh Override
+This method will work with most models as long the perquisites are fulfilled. This method can be applied to existing avatar setups without the need of redoing the avatar.
+
+### Perquisites
+* Face tracking mesh has the same amount of polygons as base mesh
+* Face tracking FBX has the same amount of bones as base FBX
+
+### Process
+1. On your existing model click on the “Body” skinned mesh renderer
+2. In the Project window navigate to the “_[Avatar Name]_ - Jerry’s Face Tracking/FBX” folder. 
+3. Replace the “Mesh” with the modified FT mesh by dragging the “Body” mesh from modified FT FBX.
+![Screenshot 2024-12-23 093323](https://github.com/user-attachments/assets/a4456ce6-bf17-4d58-8997-09985f4061ea)
+Tip - Unity by default has project window icons huge which is not very helpful. Use the slider in the bottom right corner to change the view scale.
+4. In the Project window navigate to “_[Avatar Name]_ - Jerry’s Face Tracking/Setup'' and grab the corresponding "VF - VRCFT - _[Avatar Name]_" prefab and add it to the model. Note - This has face tracking prefab in the prefab and other extra controls for face tracking
+5. On the “Avatar Descriptor” > “Playable Layers” replace FX controller and modified parameter list (Modified for taking advantage of VRCFury parameter compressor) with modified version in “AVATAR - Jerry’s Face Tracking/Setup''. Add VRCFury BlendShape Link to link face tracking to other mesh if needed.
+![Screenshot 2024-12-23 093604](https://github.com/user-attachments/assets/db57fc7b-b760-470f-abc1-c912bb7daf97)
+
 
 # Pumpkin Avatar Tools
-Pumpkin avatar tools is an Unity plugin tool that can copy one avatar asset to another. Understanding how the face tracking templates work on models is required. See template setup guide.
+Pumpkin avatar tools is an Unity plugin tool that can copy one avatar asset to another.
 
 ### Perquisites
 * No additional mesh added to the face
