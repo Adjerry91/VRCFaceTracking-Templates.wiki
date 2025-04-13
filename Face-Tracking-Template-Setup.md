@@ -61,7 +61,7 @@ This section is only needed when the face tracking blend shapes are NOT on Skinn
 
 ## Testing in Unity
 Testing in Unity verifies your model works without needing to go VRChat. It easier to debug problems in Unity than in game.
-1. Import [Lyuma Av3Emulator](https://github.com/lyuma/Av3Emulator)
+1. Import [Lyuma Av3Emulator](https://github.com/lyuma/Av3Emulator) (Use version 3.2.6, there is bugs with 3.2.6+ that break face tracking)
 2. Click on play mode in Unity
 3. Enable **Avatar 3.0 Emulator** \
 ![image6](https://github.com/user-attachments/assets/1b184560-c356-4b65-8bf0-935200cba237)
