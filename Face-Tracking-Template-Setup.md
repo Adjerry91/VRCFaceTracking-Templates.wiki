@@ -23,9 +23,9 @@ _Tip - Recommend to leave VisemesEnable on with lip tracking as face tracking ha
 1. Add/Import [VRCFury](https://vrcfury.com/download) or [Modular Avatar](https://modular-avatar.nadena.dev/)
 2. Add/Import VRCFT Jerry's Templates from [Jerry's VRCFT Templates Listing](https://adjerry91.github.io/VRCFaceTracking-Templates/) repository listing URL https://Adjerry91.github.io/VRCFaceTracking-Templates/index.json
 3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the different available blend shape VRCFury and Modular Avatar Face Tracking prefab templates. \
-![image](https://github.com/user-attachments/assets/cca8fee8-503f-4e40-8d8f-57bb58b48a2e)
-_Tip - you can change the view of the project window text on the bottom right slider_\
-_Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._
+![image](https://github.com/user-attachments/assets/cca8fee8-503f-4e40-8d8f-57bb58b48a2e)\
+   _Tip - you can change the view of the project window text on the bottom right slider_\
+   _Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._
 4. Drag the corresponding template prefab to the base of the avatar. \
 ![image](https://github.com/user-attachments/assets/e5dcd808-207a-4027-8ed6-97efc7076679)
 
@@ -54,9 +54,9 @@ This section is only needed when the face tracking blend shapes are NOT on Skinn
 3. Click the “+” to add Path Rewrite Rules
 4. Add “Body” to the “If animated path has this prefix” (This is same for all avatars)
 5. Add the name of the mesh to the “Then” section”; this can also be a path to the skinned mesh. In this example face tracking shapes are on “Zeedah” skinned mesh renderer. \
-![image2](https://github.com/user-attachments/assets/2beab0e7-f5ac-4273-8619-7187cc5b9314)
+![image](https://github.com/user-attachments/assets/cec0b395-4d31-4978-8796-36c887caa869)
 6. Debug panel will also need to be remapped to the mesh with the face tracking blendshapes. Change to the new mesh name in the “Name of skinned mesh object on avatar” \
-![image17](https://github.com/user-attachments/assets/c15c4b04-2367-44be-a280-be55bfcc4fc0)
+![image](https://github.com/user-attachments/assets/6770fcce-3df3-4b5c-ad92-70542eb6ae5c)
 
 
 ## Testing in Unity
