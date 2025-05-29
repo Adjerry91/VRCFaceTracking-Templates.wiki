@@ -5,10 +5,10 @@ This setup will go over how to set up the face tracking template animations to d
 * Unity 2022 (Required after v5.2.0+)
 * VRChat SDK 3.7.0+ (Required after v6.3.2+ for VRC Constraints used in the face tracking debug panel)
 * [VRCFaceTracking](https://docs.vrcft.io/docs/intro/getting-started) v5 setup and working. i.e. Test public face tracking avatars first before doing customs. 
-* Avatar with [SRanipal](https://docs.vrcft.io/docs/v4.0/category/intermediate), [ARkit](https://arkit-face-blendshapes.com/), and [UnifiedExpressions](https://docs.vrcft.io/docs/tutorial-avatars/tutorial-avatars-extras/unified-blendshapes) Blend Shapes - _Case Sensitive_ 
-Note what blendshapes are being used on the avatar. If you don’t know take look at this [Face Tracking Conversion](https://docs.google.com/spreadsheets/d/118jo960co3Mgw8eREFVBsaJ7z0GtKNr52IB4Bz99VTA/edit) for naming
+* Avatar with [SRanipal](https://docs.vrcft.io/docs/v4.0/category/intermediate), [ARkit](https://arkit-face-blendshapes.com/), and [UnifiedExpressions](https://docs.vrcft.io/docs/tutorial-avatars/tutorial-avatars-extras/unified-blendshapes) Blend Shapes (Case Sensitive)
+ If you don’t know take look at this [Face Tracking Conversion](https://docs.google.com/spreadsheets/d/118jo960co3Mgw8eREFVBsaJ7z0GtKNr52IB4Bz99VTA/edit) for naming
 * Avoid unpacking FBX, make sure eye bones are assigned rig configuration before unpacking.
-* Face tracking animations are pointed to the ```Body``` skinned mesh render by default. If face tracking shapes are on a different skinned mesh render, you will need to change VRCFury component to rewrite animations clips prefix. For example if face tracking shapes are on ```Face``` mesh you will need to rewrite ```Body``` to ```Face```. See Additional Setup - [Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names) section 
+* Face tracking animations are pointed to the ```Body``` skinned mesh render by default. If face tracking shapes are on a different skinned mesh render, you will need to change VRCFury component to rewrite animations clips prefix. For example if face tracking shapes are on ```Face``` mesh you will need to rewrite ```Body``` to ```Face```. Rewrite feature is NOT available on Modular Avatar prefabs. See Additional Setup - [Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names) section 
 
 ## Face Tracking Menu Controls
 Face tracking template has menu controls to allow toggling of the following:
@@ -20,10 +20,10 @@ _Tip - Recommend to leave VisemesEnable on with lip tracking as face tracking ha
 * FacialExpressionsDisabled (Bool) - If true disables facial expressions. This does not do anything within the face tracking template, it is intended to be used in transitions for hand gestures on the FX layer to disable them when either eye or lip tracking is activated.
 
 ## Prefab Setup
-1. Add/Import VCC listing https://adjerry91.github.io/VRCFaceTracking-Templates/
-2. Add/Import https://vrcfury.com/download
-3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the four different available blend shape VRCFury Face Tracking prefab templates. \
-![image15](https://github.com/user-attachments/assets/630201bb-6196-4a31-b12c-f0c321c677b1)\
+1. Add/Import [VRCFury](https://vrcfury.com/download) or [Modular Avatar](https://modular-avatar.nadena.dev/)
+2. Add/Import VRCFT Jerry's Templates from [Jerry's VRCFT Templates Listing](https://adjerry91.github.io/VRCFaceTracking-Templates/) repository listing URL https://Adjerry91.github.io/VRCFaceTracking-Templates/index.json
+3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the different available blend shape VRCFury and Modular Avatar Face Tracking prefab templates. \
+![image](https://github.com/user-attachments/assets/cca8fee8-503f-4e40-8d8f-57bb58b48a2e)
 _Tip - you can change the view of the project window text on the bottom right slider_\
 _Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._
 4. Drag the corresponding template prefab to the base of the avatar. \
