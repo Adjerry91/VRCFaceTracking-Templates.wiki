@@ -7,22 +7,14 @@ This setup will go over how to set up the face tracking template animations to d
 * [VRCFaceTracking](https://docs.vrcft.io/docs/intro/getting-started) v5 setup and working. i.e. Test public face tracking avatars first before doing customs. 
 * Avatar with [SRanipal](https://docs.vrcft.io/docs/v4.0/category/intermediate), [ARkit](https://arkit-face-blendshapes.com/), or [UnifiedExpressions](https://docs.vrcft.io/docs/tutorial-avatars/tutorial-avatars-extras/unified-blendshapes) Blend Shapes (Case Sensitive)
  If you don’t know take look at this [Face Tracking Conversion](https://docs.google.com/spreadsheets/d/118jo960co3Mgw8eREFVBsaJ7z0GtKNr52IB4Bz99VTA/edit) for naming
+   * This is NOT related to the headset you are using!
 * Avoid unpacking FBX, make sure eye bones are assigned rig configuration before unpacking.
 * Face tracking animations are pointed to the ```Body``` skinned mesh render by default. If face tracking shapes are on a different skinned mesh render, you will need to change VRCFury component to rewrite animations clips prefix. For example if face tracking shapes are on ```Face``` mesh you will need to rewrite ```Body``` to ```Face```. Rewrite feature is NOT available on Modular Avatar prefabs. See Additional Setup - [Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names) section 
-
-## Face Tracking Menu Controls
-Face tracking template has menu controls to allow toggling of the following:
-* EyeTrackingActive (Bool) -  If true enables all eye tracking animations (VRCFaceTracking) and disables VRChat eye tracking 
-* LipTrackingActive (Bool) - If true enables all  lip tracking animations (VRCFaceTracking)
-* VisemesEnable (Bool) - If true enables Visemes. 
-_Tip - Recommend to leave VisemesEnable on with lip tracking as face tracking has network lag and is not useful for talking._
-* EyeDilationEnable (Bool) - If true enables dilation tracking
-* FacialExpressionsDisabled (Bool) - If true disables facial expressions. This does not do anything within the face tracking template, it is intended to be used in transitions for hand gestures on the FX layer to disable them when either eye or lip tracking is activated.
 
 ## Prefab Setup
 1. Add/Import [VRCFury](https://vrcfury.com/download) or [Modular Avatar](https://modular-avatar.nadena.dev/)
 2. Add/Import VRCFT Jerry's Templates from [Jerry's VRCFT Templates Listing](https://adjerry91.github.io/VRCFaceTracking-Templates/) repository listing URL https://Adjerry91.github.io/VRCFaceTracking-Templates/index.json
-3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the different available blend shape VRCFury and Modular Avatar Face Tracking prefab templates. \
+3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the different available blend shape VRCFury (VF) and Modular Avatar (MA) Face Tracking prefab templates. \
 ![image](https://github.com/user-attachments/assets/cca8fee8-503f-4e40-8d8f-57bb58b48a2e)\
    _Tip - you can change the view of the project window text on the bottom right slider_\
    _Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._
@@ -54,14 +46,14 @@ This section is only needed when the face tracking blend shapes are NOT on Skinn
 3. Click the “+” to add Path Rewrite Rules
 4. Add “Body” to the “If animated path has this prefix” (This is same for all avatars)
 5. Add the name of the mesh to the “Then” section”; this can also be a path to the skinned mesh. In this example face tracking shapes are on “Zeedah” skinned mesh renderer. \
-![image](https://github.com/user-attachments/assets/cec0b395-4d31-4978-8796-36c887caa869)
+![image](https://github.com/user-attachments/assets/4058637a-10eb-4d8b-88e6-44792aa6ac15)
 6. Debug panel will also need to be remapped to the mesh with the face tracking blendshapes. Change to the new mesh name in the “Name of skinned mesh object on avatar” \
-![image](https://github.com/user-attachments/assets/6770fcce-3df3-4b5c-ad92-70542eb6ae5c)
+![image](https://github.com/user-attachments/assets/64c4d045-22f5-4b46-a7ca-d8f221ba8129)
 
 
 ## Testing in Unity
 Testing in Unity verifies your model works without needing to go VRChat. It easier to debug problems in Unity than in game.
-1. Import [Lyuma Av3Emulator](https://github.com/lyuma/Av3Emulator) (Use version 3.2.6, there is bugs with 3.2.6+ that break face tracking)
+1. Import [Lyuma Av3Emulator](https://github.com/lyuma/Av3Emulator)
 2. Click on play mode in Unity
 3. Enable **Avatar 3.0 Emulator** \
 ![image6](https://github.com/user-attachments/assets/1b184560-c356-4b65-8bf0-935200cba237)
@@ -73,3 +65,8 @@ Testing in Unity verifies your model works without needing to go VRChat. It easi
 ![image12](https://github.com/user-attachments/assets/ba1c7394-b5dd-4f36-9434-7b74c59e34c2)
 7. Test each of the sync float parameters to see to test that they control the avatar. \
 ![image4](https://github.com/user-attachments/assets/65169c8d-0af4-4ba0-8655-eaba50ec5099)
+
+## Customizing Avatar with Face Tracking
+* Avoid editing the face tracking template animator controllers, this will break future updates to the template. 
+* All parameters are exposed on the templates but do not use the raw face tracking data i.e. FT/v2/... parameters. Use OSCm/Proxy/FT/v2/... parameters with custom animations as these will be networked sycned and smoothed. 
+* If there is overrides needed on the template apply another VRCFury or Modular Avatar prefab after the template prefab with animations to override the template. 
