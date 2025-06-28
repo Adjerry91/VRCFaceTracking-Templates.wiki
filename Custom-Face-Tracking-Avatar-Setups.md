@@ -17,8 +17,7 @@ Face tracking add-ons do not cover custom avatar setups. Understanding how the f
 This method will work with most models as long the perquisites are fulfilled. This method can be applied to existing avatar setups without the need of redoing the avatar.
 
 ### Perquisites
-* Face tracking mesh has the same amount of polygons as base mesh
-* Face tracking FBX has the same amount of bones as base FBX
+* Face tracking FBX has the same amount of bones and names as base FBX
 
 ### Process
 1. On your existing model click on the “Body” skinned mesh renderer
