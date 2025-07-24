@@ -8,7 +8,7 @@ So VRCFT templates have a lot of moving parts to make the template animations wo
    1. Is VRCFT working? 
       * Do other face tracking avatars work? [Public Test Avatar World](https://vrchat.com/home/launch?worldId=wrld_b24fbb7c-9369-4cff-9242-32a35d44a8e8)
    2. How many parameters are loaded in the application?
-      * If showing 0 parameters VRCFT is not loading the avatar parameters. Reset the OSC configs.
+      * If showing 0 parameters VRCFT is not loading the avatar parameters. [Reset the OSC configs](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Troubleshooting#resetting-osc-configs).
    3. Take a look VRCFT Debug panel
       * Are the white circles (OSC Data) moving? If yes, OSC data from VRCFT is working!
       * Are the green dots (Blendshapes) moving? If no, blendshapes are not mapping to the avatar.
@@ -35,7 +35,7 @@ So VRCFT templates have a lot of moving parts to make the template animations wo
    1. Make sure they have your avatar shown. Face tracking templates are custom animations on the avatar.
    2. Go to VRCFT > Settings > Remote Testing toggle. Then go to the VRCFT debug panel. 
       * Are the remote smoothing green dots are moving? If not, reinstall the VRCFT - Jerry's package in the project. Template can get corrupted from updating on old versions. 
-      * If partial is moving then OSC data is not being sent correctly. Reset the OSC configs.
+      * If partial is moving then OSC data is not being sent correctly. [Reset the OSC configs](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Troubleshooting#resetting-osc-configs).
 
 ## Mini Guides
 ### Resetting OSC Configs
