@@ -9,7 +9,7 @@ This setup will go over how to set up the face tracking template animations to d
  If you don’t know take look at this [Face Tracking Conversion](https://docs.google.com/spreadsheets/d/118jo960co3Mgw8eREFVBsaJ7z0GtKNr52IB4Bz99VTA/edit) for naming
    * This is NOT related to the headset you are using!
 * Avoid unpacking FBX, make sure eye bones are assigned rig configuration before unpacking.
-* Face tracking animations are pointed to the ```Body``` skinned mesh render by default. If face tracking shapes are on a different skinned mesh render, you will need to change VRCFury component to rewrite animations clips prefix. For example if face tracking shapes are on ```Face``` mesh you will need to rewrite ```Body``` to ```Face```. Rewrite feature is NOT available on Modular Avatar prefabs. See Additional Setup - [Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names) section 
+* Face tracking animations are pointed to the ```Body``` skinned mesh render by default. (Case Sensitive) If face tracking shapes are on a different skinned mesh render, you will need to change VRCFury component to rewrite animations clips prefix. For example if face tracking shapes are on ```Face``` mesh you will need to rewrite ```Body``` to ```Face```. Rewrite feature is NOT available on Modular Avatar prefabs. See Additional Setup - [Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names) section 
 
 ## Prefab Setup
 1. Add/Import [VRCFury](https://vrcfury.com/download) or [Modular Avatar](https://modular-avatar.nadena.dev/)
