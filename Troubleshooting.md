@@ -49,6 +49,8 @@ So VRCFT templates have a lot of moving parts to make the template animations wo
       * Make sure the FBX rig is assigned correctly. 
       * Reset the FBX rig
 
+### Post in ```#template-help``` for advance support on [Jerry's Face Tracking Discord](https://discord.gg/yQtTsVSqx8)
+
 ## Mini Guides
 ### Resetting OSC Configs
 - When uploading face tracking to existing model will break the OSC config, known VRChat bug. You can reset VRChat configs through VRCFT v5.
