@@ -55,13 +55,11 @@ So VRCFT templates have a lot of moving parts to make the template animations wo
       * Check if the hand facial expressions have VRChat tracking states changes. Modify the animators to make sure tracking state does get applied with ```FacialExpressionsDisable``` 
 
 ### Face tracking ear control only is moving
-   1. Take a look VRCFT Debug panel
-      * Are the green dots (Blend shapes) moving? If no, blend shapes are not mapping to the avatar.
-         1. Is your avatar from face tracking add-on/DLC?
-            * If yes, all these addons have "Patcher" that unlocks custom model with face tracking. Make sure to run the patching step.
-            * Some of these patchers will replace the base model while others will place the modified FBX in new folder. Make sure to use this FBX or override the mesh on the avatar.
-         2. Are the blend shapes named correctly per the standard and correct prefab is being used on the avatar? If no, correct the blend shapes and change the prefab.
-         3. Is the mesh with the face tracking named "Body"? If no, see the [Additional Setup - Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names).
+   1. Is your avatar from face tracking add-on/DLC?
+      * If yes, all these addons have "Patcher" that unlocks custom model with face tracking. Make sure to run the patching step.
+      * Some of these patchers will replace the base model while others will place the modified FBX in new folder. Make sure to use this FBX or override the mesh on the avatar.
+   2. Are the blend shapes named correctly per the standard and correct prefab is being used on the avatar? If no, correct the blend shapes and change the prefab.
+   3. Is the mesh with the face tracking named "Body"? If no, see the [Additional Setup - Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names).
 
 ### Remote users cannot see Face tracking ear control
    1. Raw data from VRCFT OSC cannot be used for custom animations i.e. FT/v2/...
