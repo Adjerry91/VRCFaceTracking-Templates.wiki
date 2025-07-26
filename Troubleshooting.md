@@ -11,12 +11,12 @@ So VRCFT templates have a lot of moving parts to make the template animations wo
       * If showing 0 parameters VRCFT is not loading the avatar parameters. [Reset the OSC configs](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Troubleshooting#resetting-osc-configs).
    3. Take a look VRCFT Debug panel
       * Are the white circles (OSC Data) moving? If yes, OSC data from VRCFT is working!
-      * Are the green dots (Blendshapes) moving? If no, blendshapes are not mapping to the avatar.
+      * Are the green dots (Blend shapes) moving? If no, blend shapes are not mapping to the avatar.
          1. Are the blend shapes named correctly per the standard and correct prefab is being used on the avatar? If no, correct the blend shapes and change the prefab.
          2. Is the mesh with the face tracking named "Body"? If no, see the [Additional Setup - Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names).
 
 ### Facial Expressions Disable toggle is not working
-   1. The facial expressions disable toggle is not automatically applied to animators from VRCFury. You will need to modify the existing animator transitions to have the FacialExpressionsDisable toggle bool to conditions. 
+   1. The facial expressions disable toggle is not automatically applied to animators from VRCFury. You will need to modify the existing animator transitions to have the ```FacialExpressionsDisable``` toggle bool to conditions. 
       * See [Additional Setup - Modify Animators](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---modify-animators)
 
 ### Eyes rotating too far 
@@ -24,12 +24,12 @@ So VRCFT templates have a lot of moving parts to make the template animations wo
       * If they are moving the eye then the eye rotation are being doubled. To remove doubling of rotation unpack and remove the "VF_EyeRotation" or "MA_EyeRotation" sub prefab.
    2. Eye rotations are based off of the avatar rig configuration, NOT the avatar descriptor eye rotations. Change FBX rig configuration muscle settings for bone rotation adjustments.
 
-### Blendshapes are snapping to max values
-   1. Make sure you are not exporting vertex mask with the blend shapes from Blender. Unity will cause the blendshape to snap to full value when vertex masks are applied.
+### Blend shapes are snapping to max values
+   1. Make sure you are not exporting vertex mask with the blend shapes from Blender. Unity will cause the blend shapes to snap to full value when vertex masks are applied.
 
-### Some blendshapes are not activating
-   1. Check if all the blendshapes are present and named correctly on the model
-   2. Test in Unity to perform more detailed debugging of blendshapes. See [Testing in Unity](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#testing-in-unity) guide.
+### Some blend shapes are not activating
+   1. Check if all the blend shapes are present and named correctly on the model
+   2. Test in Unity to perform more detailed debugging of blend shapes. See [Testing in Unity](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#testing-in-unity) guide.
 
 ### Face tracking is only working local. Other users cannot see my face tracking.
    1. Make sure they have your avatar shown. Face tracking templates are custom animations on the avatar.
@@ -40,7 +40,7 @@ So VRCFT templates have a lot of moving parts to make the template animations wo
 ### Eye tracking is not working but face tracking is working
    1. Make sure the eye bones are assigned in the FBX rig configuration
 
-### Fail to upload
+### Failed to upload
    1. Make sure you are on VRCSDK 3.7.0+
    2. Parameters may be going over the limits
       * Reduce parameters
@@ -48,6 +48,24 @@ So VRCFT templates have a lot of moving parts to make the template animations wo
    3. Avatar non-humanoid FBX error
       * Make sure the FBX rig is assigned correctly. 
       * Reset the FBX rig
+
+### Native eye tracking and VRCFT eye tracking are mixing together
+   1. In VRChat check the Avatar Debug tracking states (Not VRCFT Debug and OSC Debug). When in VRCFT tracking the eye should be in "Animation" state.
+      * If it is "Tracking" state the avatar is using the VRChat native face tracking and VRCFT eye tracking combined.
+      * Check if the hand facial expressions have VRChat tracking states changes. Modify the animators to make sure tracking state does get applied with ```FacialExpressionsDisable``` 
+
+### Face tracking ear control only is moving
+   1. Take a look VRCFT Debug panel
+      * Are the green dots (Blend shapes) moving? If no, blend shapes are not mapping to the avatar.
+         1. Is your avatar from face tracking add-on/DLC?
+            * If yes, all these addons have "Patcher" that unlocks custom model with face tracking. Make sure to run the patching step.
+            * Some of these patchers will replace the base model while others will place the modified FBX in new folder. Make sure to use this FBX or override the mesh on the avatar.
+         2. Are the blend shapes named correctly per the standard and correct prefab is being used on the avatar? If no, correct the blend shapes and change the prefab.
+         3. Is the mesh with the face tracking named "Body"? If no, see the [Additional Setup - Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names).
+
+### Remote users cannot see Face tracking ear control
+   1. Raw data from VRCFT OSC cannot be used for custom animations i.e. FT/v2/...
+      * Custom animations have to used the smoothed parameters i.e. OSCm/Proxy/FT/v2/...
 
 ## Mini Guides
 ### Resetting OSC Configs
