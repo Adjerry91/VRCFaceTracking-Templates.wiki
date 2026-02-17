@@ -61,7 +61,7 @@ Mesh data transfer is a Blender add-on tool that allows the transfer of blendsha
 * Add [CATS Plugin](https://github.com/AraHaan/cats-blender-plugin/tree/development) plugin to Blender ⚠️**END OF LIFE**⚠️
    - Main branch/Released version: Blender 2.79, 2.8x, and 2.9x
    - Dev Branch: Blender 3.0 to 3.6.x (recommend unofficial for 3.6.x)
-   - [Unofficial Cat's](https://cats.neoneko.xyz/) Blender Plugin: Blender 3.6.x to 4.5
+   - [Unofficial Cat's](https://github.com/teamneoneko/Cats-Blender-Plugin) Blender Plugin: Blender 3.6.x to 5.0
    - Substitute CATS plugin with [Avatar Toolkit](https://github.com/teamneoneko/Avatar-Toolkit) plugin (Blender 4.5.x+)
 
 ### Process
