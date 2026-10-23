@@ -64,6 +64,8 @@ Mesh data transfer is a Blender add-on tool that allows the transfer of blendsha
    - [Unofficial Cat's](https://github.com/teamneoneko/Cats-Blender-Plugin) Blender Plugin: Blender 3.6.x to 5.0
    - Substitute CATS plugin with [Avatar Toolkit](https://github.com/teamneoneko/Avatar-Toolkit) plugin (Blender 4.5.x+)
 
+_Tip - If there are existing face tracking blendshapes (UE, ARkit, SRanipal) on the avatar it recommend to remove these blendshapes._
+
 ### Process
 1. Import both models into Blender
 2. Line up the meshes. These need to be overlayed. If there are major differences mesh data transfer will not work. 
