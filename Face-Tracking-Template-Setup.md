@@ -15,10 +15,12 @@ This setup will go over how to set up the face tracking template animations to d
 ## Prefab Setup
 1. Add/Import [VRCFury](https://vrcfury.com/download)
 2. Add/Import VRCFT Jerry's Templates from [Jerry's VRCFT Templates Listing](https://adjerry91.github.io/VRCFaceTracking-Templates/) repository listing URL https://Adjerry91.github.io/VRCFaceTracking-Templates/index.json
-3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder.\
+3. Make sure eye/face face tracking is disabled in the avatar descriptor. The prefab will handle the face tracking.
+4. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder.\
 <img width="307" height="117" alt="Q01_Prefabs" src="https://github.com/user-attachments/assets/4e13a777-544e-4aab-b206-757d6fdf9f54" />\
    _Tip - you can change the view of the project window text on the bottom right slider_\
-   _Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._
+   _Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._\
+   _Warning - Do not click auto-fill blend shapes_
 4. Drag the corresponding template prefab to the base of the avatar.\
 <img width="595" height="132" alt="Q02_Prefab_on_Avatar" src="https://github.com/user-attachments/assets/7b25686e-7069-46f2-b417-7d1d4ab47e93" />\
 
