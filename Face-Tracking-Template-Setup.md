@@ -2,8 +2,9 @@
 This setup will go over how to set up the face tracking template animations to drive blend shapes and eye movements to Unity for VRChat.
  
 ## Prerequisites
-* Unity 2022 (Required after v5.2.0+)
-* VRChat SDK 3.7.0+ (Required after v6.3.2+ for VRC Constraints used in the face tracking debug panel)
+* Unity 2022
+* VRChat SDK 3.10.6+ 
+* VRCFury 1.1529.0+
 * [VRCFaceTracking](https://docs.vrcft.io/docs/intro/getting-started) v5 setup and working. i.e. Test public face tracking avatars first before doing customs. 
 * Avatar with [SRanipal](https://docs.vrcft.io/docs/v4.0/category/intermediate), [ARkit](https://arkit-face-blendshapes.com/), or [UnifiedExpressions](https://docs.vrcft.io/docs/tutorial-avatars/tutorial-avatars-extras/unified-blendshapes) Blend Shapes (Case Sensitive)
  If you don’t know take look at this [Face Tracking Conversion](https://docs.google.com/spreadsheets/d/118jo960co3Mgw8eREFVBsaJ7z0GtKNr52IB4Bz99VTA/edit) for naming
@@ -12,31 +13,24 @@ This setup will go over how to set up the face tracking template animations to d
 * Face tracking animations are pointed to the ```Body``` skinned mesh render by default. (Case Sensitive) If face tracking shapes are on a different skinned mesh render, you will need to change VRCFury component to rewrite animations clips prefix. For example if face tracking shapes are on ```Face``` mesh you will need to rewrite ```Body``` to ```Face```. Rewrite feature is NOT available on Modular Avatar prefabs. See Additional Setup - [Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names) section 
 
 ## Prefab Setup
-1. Add/Import [VRCFury](https://vrcfury.com/download) or [Modular Avatar](https://modular-avatar.nadena.dev/)
+1. Add/Import [VRCFury](https://vrcfury.com/download)
 2. Add/Import VRCFT Jerry's Templates from [Jerry's VRCFT Templates Listing](https://adjerry91.github.io/VRCFaceTracking-Templates/) repository listing URL https://Adjerry91.github.io/VRCFaceTracking-Templates/index.json
-3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder. You will see the different available blend shape VRCFury (VF) and Modular Avatar (MA) Face Tracking prefab templates. \
-![image](https://github.com/user-attachments/assets/cca8fee8-503f-4e40-8d8f-57bb58b48a2e)\
+3. Go to the **Packages/VRCFT - Jerry’s Templates/Prefabs** folder.\
+<img width="307" height="117" alt="Q01_Prefabs" src="https://github.com/user-attachments/assets/4e13a777-544e-4aab-b206-757d6fdf9f54" />\
    _Tip - you can change the view of the project window text on the bottom right slider_\
    _Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._
-4. Drag the corresponding template prefab to the base of the avatar. \
-![image](https://github.com/user-attachments/assets/e5dcd808-207a-4027-8ed6-97efc7076679)
+4. Drag the corresponding template prefab to the base of the avatar.\
+<img width="595" height="132" alt="Q02_Prefab_on_Avatar" src="https://github.com/user-attachments/assets/7b25686e-7069-46f2-b417-7d1d4ab47e93" />\
+
 
 ## Additional Setup - Modify Animators
 Blocking hand gestures and blinking overlaying with the face tracking.
-1. Show Animator and Animation Windows\
-![image10](https://github.com/user-attachments/assets/d5bc0917-3ea8-4748-a078-ddcb3f62ec15)\
+1. Show Animator and Animation Windows
 2. Create the following parameters:
-   * **EyeTrackingActive** (Float)\
-_Note - in parameters list EyeTrackingActive is a bool but in the animator it has to be float because of the face tracking template type casting._
-   * **FacialExpressionsDisabled** (Bool)\
-![image1](https://github.com/user-attachments/assets/4d225ae2-c65e-4fbf-9ef6-4902ccb5e60f)
-3. Add conditions for all hand gestures transitions to disable hand emotes. Click plus icon and add **FacialExpressionsDisabled** and set it to **False**. The toggle will automatically turn off gestures when starting face or eye tracking.\
-![image3](https://github.com/user-attachments/assets/77b3708f-88bd-4ebc-8397-129f0ed3cd0c)   
+   * **UserEyeTracking** (Bool)
+   * **FacialExpressionsDisabled** (Bool)
+3. Add conditions for all hand gestures transitions to disable hand emotes. Click plus icon and add **FacialExpressionsDisabled** and set it to **False**. The toggle will automatically turn off gestures when starting face or eye tracking.
 4. If blink is within the FX animator, add transition logic to disable the blinking animation. 
-   * **EyeTrackingActive Greater 0.5** is equivalent to **True**
-   * **EyeTrackingActive Less 0.5** is equivalent to **False**\
-![image7](https://github.com/user-attachments/assets/be363ce0-f928-4970-86ee-25351858bede)
-![image8](https://github.com/user-attachments/assets/e8589c01-bb11-44e2-b9dc-9187233584e6)
    _Note the multiple arrows on the exit transitions is equivalent to “OR” logic statement. Right click transition from and select make transition then select exit as the destination. Click the exit transition arrows and you will see a new transition added to the list. Expand the settings, uncheck the exit time and change the transition duration desired, this is the time delay for the transition._
 
 ## Additional Setup - Non-Standard Mesh Names
@@ -51,7 +45,9 @@ This section is only needed when the face tracking blend shapes are NOT on Skinn
 ![image](https://github.com/user-attachments/assets/64c4d045-22f5-4b46-a7ca-d8f221ba8129)
 
 
-## Testing in Unity
+## Testing in Unity 
+**(Not available with native face tracking v8.0.0+)**
+
 Testing in Unity verifies your model works without needing to go VRChat. It easier to debug problems in Unity than in game.
 1. Import [Lyuma Av3Emulator](https://github.com/lyuma/Av3Emulator)
 2. Click on play mode in Unity
